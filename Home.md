@@ -1,1 +1,9 @@
-Welcome to the Everyday wiki!
+This page is the wiki for the Everyday app (a glanceable dashboard for augmented reality glasses).
+
+### Installation
+
+Go to Installation for a walkthrough on how to get the app on your glasses and phone.
+
+### Troubleshooting
+
+If it seems like some of the data in the dashboard are not updating correctly, go here.
