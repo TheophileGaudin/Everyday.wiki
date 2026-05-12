@@ -2,8 +2,8 @@ This page is the wiki for the Everyday app (a glanceable dashboard for augmented
 
 # Installation
 
-Go to Installation for a walkthrough on how to get the app on your glasses and phone.
+Go to [Installation](https://github.com/TheophileGaudin/Everyday/wiki/Installation) for a walkthrough on how to get the app on your glasses and phone.
 
 # Troubleshooting
 
-If it seems like some of the data in the dashboard are not updating correctly, go here.
+If it seems like some of the data in the dashboard are not updating correctly, go to Troubleshooting.
