@@ -1,5 +1,7 @@
 # Refreshing issues
 
+Read this section if one or more of the widgets fail to refresh.
+
 To refresh weather, news, finance, speedometer data, location data need to be enabled on the phone.
 
 Make sure:
