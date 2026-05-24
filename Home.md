@@ -7,3 +7,7 @@ Go to [Installation](https://github.com/TheophileGaudin/Everyday/wiki/Installati
 # Troubleshooting
 
 If it seems like some of the data in the dashboard are not updating correctly, go to [Troubleshooting](https://github.com/TheophileGaudin/Everyday/wiki/Troubleshooting).
+
+# How-to
+
+Tips and tricks to [use Everyday effortlessly](). 
