@@ -1,3 +1,5 @@
+You need to connect to your google account so updates are sent to the Calendar in the glasses. This needs to be done only once, then every time you open Everyday app you'll be connected automatically.
+
 ## Prerequisites
 
 1. Phone connected to the Internet
@@ -21,4 +23,4 @@
 9. Tick the checkbox granting access to Google Calendar.
 10. Scroll down and tap "Continue".
 
-Now the calendar widget should receive regular updates from your Google Account. This set up needs to be done only once, then every time you open Everyday app you'll be connected automatically.
+Now the calendar widget should receive regular updates from your Google Account. 
