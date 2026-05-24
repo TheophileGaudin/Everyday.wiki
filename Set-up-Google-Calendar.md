@@ -19,6 +19,6 @@
 7. Tap "Go to Everyday (unsafe)".
 8. Tap "Continue".
 9. Tick the checkbox granting access to Google Calendar.
-10. Scroll down and tap Continue.
+10. Scroll down and tap "Continue".
 
 Now the calendar widget should receive updates from your Google Account.
