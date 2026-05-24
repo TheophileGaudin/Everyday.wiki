@@ -1,3 +1,24 @@
-- TO BE WRITTEN -
+## Prerequisites
 
-_I am not using AI to write the Wiki, I write all of it by hand. This is human to human communication._
+1. Phone connected to the Internet
+2. Everyday companion app installed on the phone, running, connected to the glasses
+3. Everyday app installed on the glasses, running
+4. Calendar widget visible in the glasses
+
+## Steps
+
+# Glasses
+1. On the glasses, double-tap to open the context menu.
+2. Tap Settings in the context menu.
+3. Open the menu with the Google icon.
+4. Tap "Continue on phone".
+
+# Phone
+5. The Google OAuth window opens on your phone. Select the Google account you want to use.
+6. If you see the warning “Google hasn’t verified this app” or “This app isn’t verified”, tap Advanced.
+7. Tap "Go to Everyday (unsafe)".
+8. Tap "Continue".
+9. Tick the checkbox granting access to Google Calendar.
+10. Scroll down and tap Continue.
+
+Now the calendar widget should receive updates from your Google Account.
