@@ -3,4 +3,4 @@
 - [Home](Home)
   - [Installation](Installation)
   - [Troubleshooting](Troubleshooting)
-  - [How‐To](How-To)
+  - [How‐To](How%E2%80%90To)
