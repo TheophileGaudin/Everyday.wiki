@@ -14,4 +14,4 @@ See below how to use phone subtitling.
 3. If the text-to-speech model hasn't been downloaded (only needed once, at first use), wait until it downloads
 4. Your phone can now be subtitled in the glasses. If subtitling YouTube, start playing the video on your phone and subtitles will appear in the glasses.
 
-The subtitling toggles off automatically if you remove your glasses (if they get disconnected from the phone), but you can also toggle it off using the same toggle that switches it on.
+The subtitling toggles off automatically if you remove your glasses (if they get disconnected from the phone), but you can also toggle it off using the same toggle that switches it on. Closing the subtitling widget or switching to another layout that doesn't have the subtitling widget will also stop subtitling.
