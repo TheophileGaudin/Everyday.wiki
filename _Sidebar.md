@@ -6,3 +6,4 @@
   - [How‐To](How%E2%80%90To)
     - [Quickly open YouTube](https://github.com/TheophileGaudin/Everyday/wiki/Open-YouTube-on-glasses-from-phone)
     - [Set up Google Calendar](https://github.com/TheophileGaudin/Everyday/wiki/Set-up-Google-Calendar)
+    - [Subtitle your phone]()
