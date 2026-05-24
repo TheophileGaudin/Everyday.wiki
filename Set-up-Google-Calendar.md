@@ -21,4 +21,4 @@
 9. Tick the checkbox granting access to Google Calendar.
 10. Scroll down and tap "Continue".
 
-Now the calendar widget should receive updates from your Google Account.
+Now the calendar widget should receive regular updates from your Google Account. This set up needs to be done only once, then every time you open Everyday app you'll be connected automatically.
