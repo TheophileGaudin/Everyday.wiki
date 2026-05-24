@@ -5,4 +5,4 @@
   - [Troubleshooting](Troubleshooting)
   - [How‐To](How%E2%80%90To)
     - [Quickly open YouTube](https://github.com/TheophileGaudin/Everyday/wiki/Open-YouTube-on-glasses-from-phone)
-    - [Set up Google OAuth]()
+    - [Set up Google Calendar]()
