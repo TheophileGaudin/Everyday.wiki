@@ -7,13 +7,13 @@
 
 ## Steps
 
-# Glasses
+### Glasses
 1. On the glasses, double-tap to open the context menu.
 2. Tap Settings in the context menu.
 3. Open the menu with the Google icon.
 4. Tap "Continue on phone".
 
-# Phone
+### Phone
 5. The Google OAuth window opens on your phone. Select the Google account you want to use.
 6. If you see the warning “Google hasn’t verified this app” or “This app isn’t verified”, tap Advanced.
 7. Tap "Go to Everyday (unsafe)".
