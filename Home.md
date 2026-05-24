@@ -10,4 +10,4 @@ If it seems like some of the data in the dashboard are not updating correctly, g
 
 # How-to
 
-Tips and tricks to [use Everyday effortlessly](). 
+Tips and tricks to [use Everyday effortlessly](https://github.com/TheophileGaudin/Everyday/wiki/How%E2%80%90To). 
